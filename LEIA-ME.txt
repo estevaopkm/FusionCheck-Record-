@@ -1,0 +1,60 @@
+FUSIONCHECK RECORD
+Registro do posicionamento do paciente na tomografia de planejamento.
+
+COMO USAR
+Toque em Nova ficha e siga as etapas: Paciente, Protocolo, Posicao, Acessorios, Fotos, Corte e observacoes.
+Ao tocar em Continuar, a etapa fecha e a proxima abre. Toque em qualquer etapa para voltar a ela.
+Em Acessorios, fotografe cada acessorio do servico: a miniatura aparece na ficha e no relatorio.
+O rascunho salva sozinho, tambem sem internet.
+No fim, toque em Gerar relatorio, confira com o pedido medico e imprima ou salve o PDF (folha A4).
+Alterar uma ficha ja impressa ou salva em PDF cria uma nova versao. A anterior fica no Historico.
+
+FOTOS
+Rosto, frontal, lateral e superior sao obrigatorias e saem em quatro quadrantes. Tire com o celular deitado.
+A camera do celular pode deixar uma copia da foto, sem cobertura, na galeria do aparelho, conforme o modelo. Confira no seu e apague se for o caso.
+
+PUBLICAR O PROGRAMA (uma vez)
+Repositorio PUBLICO: contem so o programa, nenhum dado de paciente.
+  1. Em github.com, crie um repositorio publico, por exemplo fusioncheck-record.
+  2. Extraia o zip e envie todos os arquivos soltos, nao o zip. O index.html fica na raiz.
+  3. Em Settings > Pages, escolha Deploy from a branch, main, / (root) e salve.
+Para atualizar, envie os arquivos novos ao mesmo repositorio.
+
+INSTALAR NO CELULAR OU TABLET
+Abra o endereco do GitHub Pages:
+  Android: Chrome > menu de tres pontos > Instalar app.
+  iPhone: Safari > Compartilhar > Adicionar a Tela de Inicio.
+A foto usa a camera do proprio celular, sem pedir autorizacao ao navegador.
+No PC, use o mesmo endereco ou abra o index.html da pasta extraida do zip, no Chrome ou no Edge.
+No celular, use sempre o endereco publicado: o arquivo aberto do zip pode nao guardar as fichas ao fechar.
+
+SINCRONIZAR (OPCIONAL)
+Fica em Arquivos > Sincronizar. A ponte e um repositorio PRIVADO do seu GitHub. Tudo e cifrado no aparelho antes de sair.
+No PC raiz, uma vez:
+  1. Crie um repositorio privado, por exemplo record-dados. Nao use o do programa nem o do Dosimetry.
+  2. Crie um token fine-grained: Repository access so para esse repositorio; Permissions > Contents: Read and write.
+  3. No app: Sincronizar > Sim > Este e o PC raiz. Cole repositorio e token.
+Em cada celular ou outro PC:
+  1. No PC raiz, clique em Conectar um celular ou PC. Aparece um codigo.
+  2. No outro aparelho: Sincronizar > Sim > Celular ou outro PC > Ler codigo com a camera.
+  No iPhone, instale o app primeiro e conecte de dentro dele.
+O codigo vale como senha: nao fotografe nem envie por mensagem. Guarde-o em lugar seguro.
+Token venceu: crie outro e use Trocar token em cada aparelho.
+Aparelho perdido: apague o token no GitHub, crie outro e troque nos demais.
+O PC raiz guarda todas as fotos. Nos outros aparelhos, as fotos de fichas concluidas ha mais de 7 dias saem da memoria e voltam quando a ficha e aberta com internet.
+
+DADOS DE PACIENTES (LGPD)
+Este app guarda nomes, prontuarios e fotos de pacientes. Antes de usar com pacientes reais:
+- Peca autorizacao formal da instituicao (encarregado de dados e TI) para usar o GitHub, mesmo com os dados cifrados.
+- Use aparelhos da instituicao, com bloqueio de tela. O app nao tem senha propria.
+- Dentro do aparelho e nas copias em arquivo os dados NAO sao cifrados.
+- Excluir uma ficha apaga os dados nos aparelhos. O historico do repositorio privado ainda guarda a versao cifrada antiga. Para apagar de vez, apague o repositorio.
+- A foto original, sem cobertura, nao e guardada pelo app quando a cobertura e feita na hora da foto. Se for coberta depois, vale a regra acima.
+- Nao publique paginas de terceiros na sua conta do GitHub Pages: elas dividem o mesmo endereco e poderiam ler os dados do navegador.
+Sem sincronizar, passe fichas por arquivo ou conecte uma pasta do PC ou da rede (Arquivos).
+
+COPIA DE SEGURANCA
+Arquivos > Copia em arquivo > Salvar copia de tudo, toda semana, no PC raiz.
+
+VALIDACAO
+O app ainda nao foi validado para uso clinico. Teste com pacientes ficticios e depois em paralelo com o papel, comecando pela prostata.
